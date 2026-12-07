@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -26,8 +26,8 @@ dev = ["ruff>=0.17,<0.18", "pyright"]
 
 [project.urls]
 Homepage = "https://github.com/bvandrc/serato-usb-export"
-Repository = "https://github.com/bvandrc/serato-tools"
-Issues = "https://github.com/bvandrc/serato-tools/issues"
+Repository = "https://github.com/bvandrc/serato-usb-export"
+Issues = "https://github.com/bvandrc/serato-usb-export/issues"
 Changelog = "https://github.com/bvandrc/serato-usb-export/blob/main/CHANGELOG.md"
 
 [project.scripts]
@@ -48,6 +48,7 @@ ignore = [
     "D",  # docstring style: the wrapper's modules only re-export serato-tools' main
     "CPY",  # copyright notices
     "COM",  # trailing commas: the formatter adds them, and COM812 conflicts with it
+    "E501",  # line length: the formatter wraps code; what is left is long strings
     "ISC001",  # implicitly concatenated strings on one line: conflicts with the formatter
 ]
 
@@ -55,3 +56,6 @@ ignore = [
 [tool.ruff.lint.isort]
 known-first-party = ["serato_usb_export"]
 combine-as-imports = true
+
+[tool.pyright]
+exclude = ["build", "dist", "**/__pycache__", "**/.*"]
