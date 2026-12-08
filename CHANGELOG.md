@@ -6,14 +6,14 @@ Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **[BREAKING]** Removed `--drive_dir`, `--source_dir`, and `--crate_matcher`, the other names of `--drive`, `--source`, and `--crates`.
   - **Upgrading:** Use `--drive` (or `-d`), `--source` (or `-s`), and `--crates` (or `-c`).
-- Feature: Export a library other than the home one with `--source`, its `_Serato_` folder or the drive it's on.
-- Feature: `--delete_unused_tracks` deletes the other files in the drive's Tracks folder, such as tracks no exported crate uses.
-- Feature: Options take hyphens or underscores between words, either way, such as `--root-crate` or `--root_crate`.
-- Fix: The drive keeps its History and the rest of its `_Serato_` folder, your crate order, and which crates are collapsed.
-- Fix: Tracks that share a filename are all exported, rather than only the first, and a track that crates list under paths differing only in case is copied once.
-- Fix: Stems files named with their separation's version are copied with their track, rather than failing the export.
-- Fix: An export with a library file it can't read fails before writing anything to the drive.
-- Performance: Exporting again is much faster when few tracks have changed.
+- **Feature:** Export a library other than the home one with `--source`, its `_Serato_` folder or the drive it's on.
+- **Feature:** `--delete_unused_tracks` deletes the other files in the drive's Tracks folder, such as tracks no exported crate uses.
+- **Feature:** Options take hyphens or underscores between words, either way, such as `--root-crate` or `--root_crate`.
+- **Fix:** The drive keeps its History and the rest of its `_Serato_` folder, your crate order, and which crates are collapsed.
+- **Fix:** Tracks that share a filename are all exported, rather than only the first, and a track that crates list under paths differing only in case is copied once.
+- **Fix:** Stems files named with their separation's version are copied with their track, rather than failing the export.
+- **Fix:** An export with a library file it can't read fails before writing anything to the drive.
+- **Performance:** Exporting again is much faster when few tracks have changed.
 - Require serato-tools 7.1.0 or newer.
 
 ## [1.2.2] - 2026-11-24
