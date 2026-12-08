@@ -20,6 +20,7 @@ The repo's conventions live in `conventions/` and are imported here in full. The
 `conventions/` is synced from `bvandrc/bvandrc-conventions` by `.github/workflows/sync-conventions.yml`, which deletes and recreates the directory on every run, so edits made here are lost: change them upstream. When a sync adds a new file to `conventions/`, add a matching `@conventions/<file>` import here.
 
 - Python 3.12+ (matches serato-tools).
+- `[project.urls]`: `Repository` and `Issues` point at serato-tools, where the code lives and bugs get fixed, rather than at this repo as `pypi-publishing.md` says. `Homepage` and `Changelog` stay on this repo, which holds the README and the changelog.
 
 ## Updating serato-tools
 

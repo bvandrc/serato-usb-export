@@ -26,8 +26,8 @@ dev = ["ruff>=0.17,<0.18", "pyright"]
 
 [project.urls]
 Homepage = "https://github.com/bvandrc/serato-usb-export"
-Repository = "https://github.com/bvandrc/serato-usb-export"
-Issues = "https://github.com/bvandrc/serato-usb-export/issues"
+Repository = "https://github.com/bvandrc/serato-tools"
+Issues = "https://github.com/bvandrc/serato-tools/issues"
 Changelog = "https://github.com/bvandrc/serato-usb-export/blob/main/CHANGELOG.md"
 
 [project.scripts]
