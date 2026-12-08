@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -48,6 +48,7 @@ ignore = [
     "D",  # docstring style: the wrapper's modules only re-export serato-tools' main
     "CPY",  # copyright notices
     "COM",  # trailing commas: the formatter adds them, and COM812 conflicts with it
+    "E501",  # line length: the formatter wraps code; what is left is long strings
     "ISC001",  # implicitly concatenated strings on one line: conflicts with the formatter
 ]
 
@@ -55,3 +56,6 @@ ignore = [
 [tool.ruff.lint.isort]
 known-first-party = ["serato_usb_export"]
 combine-as-imports = true
+
+[tool.pyright]
+exclude = ["build", "dist", "**/__pycache__", "**/.*"]
