@@ -18,26 +18,26 @@ _Quote crate matchers (e.g. `"*"`) so your shell doesn't expand them into file n
 **Windows**
 
 ```cmd
-serato_usb_export --drive E --crate_matcher "*"
+serato_usb_export --drive E --crates "*"
 ```
 
 **Mac**
 
 ```cmd
-serato_usb_export --drive "/Volumes/MY_USB/" --crate_matcher "*"
+serato_usb_export --drive "/Volumes/MY_USB/" --crates "*"
 ```
 
 **Linux**
 
 ```cmd
-serato_usb_export --drive "/media/dave/MY_USB/" --crate_matcher "*"
+serato_usb_export --drive "/media/dave/MY_USB/" --crates "*"
 ```
 
 ### More examples
 _**See [Arguments](#Arguments) section below for configuration info**_
 
 ```cmd
-serato_usb_export --drive E --crate_matcher "*house*" "*techno*" "*bass*" --root_crate="Dave USB Drive"
+serato_usb_export --drive E --crates "*house*" "*techno*" "*bass*" --root_crate="Dave USB Drive"
 ```
 
 
@@ -46,17 +46,27 @@ serato_usb_export --drive E --crate_matcher "*house*" "*techno*" "*bass*" --root
 - `serato_usb_export --help`
 
   See argument usage
-- `-d, --drive, --drive_dir`
+- `-d, --drive`
 
   Directory of the destination drive. Example: `E` on Windows, `/Volumes/USB` on macOS
 
-- `-c, --crates, --crate_matcher`
+- `-c, --crates`
 
   Glob or Regex matcher for the names of crates and smartcrates to sync, without the file extension, e.g. `*house*`. Can pass multiple, e.g. `*house* *techno*`. To copy all crates, pass `*`
+
+- `-s, --source`
+
+  The library to export from: its `_Serato_` folder, or the drive it's on (e.g. `D` on Windows, `/Volumes/Music` on macOS). Defaults to the home library, `~/Music/_Serato_`
 
 - `-r, --root_crate`
 
   Not required, but is nice when plugging your drive into another DJ's laptop. Sets all crates to be within this crate on the destination drive
+
+- `--delete_unused_tracks`
+
+  Delete every other file in the drive's Tracks folder, such as tracks since taken out of the crates
+
+Options take hyphens or underscores between words, either way, such as `--root-crate` or `--root_crate`.
 
 ### Contributing / Issues
 
