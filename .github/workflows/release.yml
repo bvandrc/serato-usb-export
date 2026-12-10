@@ -17,7 +17,7 @@ jobs:
       artifact-name: ${{ steps.build.outputs.artifact-name }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # builds and checks the distributions, uploads them, and checks the tag matches their version
       - name: Build
@@ -38,7 +38,7 @@ jobs:
     steps:
       # for CHANGELOG.md
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # replaces any notes written on the release, so the changelog is the one source
       - name: Fill in the release notes from the changelog
@@ -47,7 +47,7 @@ jobs:
           version: ${{ needs.build.outputs.version }}
 
       - name: Download dist
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: ${{ needs.build.outputs.artifact-name }}
           path: dist/
