@@ -17,10 +17,10 @@ jobs:
         python-version: ["3.12", "3.13", "3.14"]
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v7
       with:
         python-version: ${{ matrix.python-version }}
 
@@ -33,7 +33,7 @@ jobs:
       run: serato_usb_export --help
 
     - name: Type Check
-      uses: jakebailey/pyright-action@v1
+      uses: jakebailey/pyright-action@v3
 
     # Ruff's output doesn't depend on the Python version: it checks against requires-python, not the running one
     - name: Lint
